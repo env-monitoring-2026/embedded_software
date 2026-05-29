@@ -1,0 +1,9 @@
+#ifndef SMS_CONFIG_H
+#define SMS_CONFIG_H
+
+#define SMS_PHONE_NUMBER "+79213086945"
+#define IF_SEND_PARAMS 1
+#define SMS_SEND_INTERVAL 300
+#define IF_SEND_DIAGNOSTIC 1
+
+#endif

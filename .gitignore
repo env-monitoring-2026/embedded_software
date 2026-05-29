@@ -1,0 +1,21 @@
+/Debug EEPROM/
+/Debug Flash/
+# Сборка и временные файлы
+Debug/
+Release/
+*.o
+*.elf
+*.hex
+*.bin
+*.map
+
+# Файлы среды разработки
+.metadata/
+.settings/
+.cproject
+.project
+*.launch
+
+# Системные файлы
+.DS_Store
+Thumbs.db
